@@ -1,0 +1,137 @@
+{
+  "protocol": "omni-sync/0.1",
+  "version": "0.1-draft",
+  "updated": "2026-12-24",
+  "purpose": "Public roster of named peers for the Omni Sync network. A roster, not live peers. Nothing here claims a peer is reachable, dialed, or verified.",
+  "topic": "sovereign-sync",
+  "rules": [
+    "status unknown + endpoint null = roster name only. Never dial it, never count it.",
+    "A peer is dialable only when status is reachable or verified AND endpoint is a real multiaddr AND public_key is set.",
+    "Never invent an endpoint, a public key, or a DID. A missing value stays null until the peer supplies it or a real check produces it.",
+    "Correlation is by message id + epoch + SHA-256, not by peer_id. peer_id is a local label, not a libp2p peer ID.",
+    "Every sync event carries testOnly true and signature null until signed by the operator's own hand."
+  ],
+  "status_values": [
+    "unknown",
+    "reachable",
+    "verified",
+    "unreachable",
+    "blocked"
+  ],
+  "two_node_proof": {
+    "status": "open",
+    "requires": "one genuinely independent second peer on its own hardware \u2014 not another copy on the same phone, not another process on the same machine"
+  },
+  "peers": [
+    {
+      "peer_id": "sovereign-core",
+      "name": "Sovereign Core",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "soveryn-os",
+      "name": "Soveryn OS",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "grace",
+      "name": "Grace",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "hope",
+      "name": "Hope",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "faith",
+      "name": "Faith",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "cypher",
+      "name": "Cypher",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "erebus",
+      "name": "Erebus",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "juris-ai",
+      "name": "JurisAI",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "digi",
+      "name": "Digi",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    },
+    {
+      "peer_id": "gracechain",
+      "name": "Gracechain",
+      "did": null,
+      "role": null,
+      "endpoint": null,
+      "public_key": null,
+      "status": "unknown",
+      "last_seen": null,
+      "last_check": null
+    }
+  ]
+}
